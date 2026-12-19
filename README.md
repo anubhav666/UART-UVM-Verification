@@ -211,7 +211,7 @@ Makefile  LICENSE  README.md
 
 ## License
 
-MIT, see `LICENSE`.
+MIT, see [LICENSE](LICENSE).
 
 ## Author
 
