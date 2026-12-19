@@ -212,8 +212,3 @@ Makefile  LICENSE  README.md
 ## License
 
 MIT, see [LICENSE](LICENSE).
-
-## Author
-
-**Anubhav Dutta**, M.Tech VLSI, NIT Goa ·
-[GitHub](https://github.com/anubhav666) · [LinkedIn](https://linkedin.com/in/luke-anubis)
